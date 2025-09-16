@@ -1,0 +1,108 @@
+----------------------------------------------------
+            🌐 CSS - Introduction 
+----------------------------------------------------
+
+=> What is CSS?
+CSS stands for **Cascading Style Sheets**.  
+It is used to **style** the HTML content.
+
+=> Example: Changing text color, background, font, size, layout, etc.
+
+----------------------------------------------------
+
+1. Step by Step CSS Understanding
+
+Step 1: HTML and CSS are used together.
+        HTML makes the structure.
+        CSS adds design to it.
+
+Step 2: CSS can be written in 3 ways:
+        a) Inline CSS
+        b) Internal CSS
+        c) External CSS
+
+----------------------------------------------------
+
+=> Example 1: Inline CSS
+
+<html>
+  <body>
+    <h1 style="color: blue;">This is a Blue Heading</h1>
+  </body>
+</html>
+
+ Explanation:
+"style" is added directly inside the tag.
+"color: blue;" changes the text color.
+
+----------------------------------------------------
+
+=> Example 2: Internal CSS
+
+<html>
+  <head>
+    <style>
+      h1 {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This is a Green Heading</h1>
+  </body>
+</html>
+
+=> Explanation:
+CSS is written inside the `<style>` tag in `<head>` section.
+
+----------------------------------------------------
+
+=> Example 3: External CSS
+
+- Create two files:
+
+1️.index.html
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>This is from External CSS</h1>
+  </body>
+</html>
+
+2️.style.css
+h1 {
+  color: red;
+}
+
+ Explanation:
+CSS is written in a separate file (style.css).
+
+----------------------------------------------------
+
+=> Use of CSS:
+ - Colors  
+ - Fonts  
+ - Spacing  
+ - Layout  
+ - Responsive Design
+
+----------------------------------------------------
+
+ Simple Tip:
+CSS always works with **selectors** (like h1, p, .class, #id)  
+and **properties** (like color, font-size) and **values**.
+
+- Example:
+p {
+  font-size: 20px;
+  color: orange;
+}
+
+----------------------------------------------------
+
+Next Topic:
+CSS Selectors and Properties (in next page)
+
+----------------------------------------------------

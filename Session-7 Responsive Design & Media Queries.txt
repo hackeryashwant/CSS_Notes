@@ -1,0 +1,94 @@
+
+----------------------------------------------------
+      CSS Responsive Design & Media Queries (Page 7)
+----------------------------------------------------
+
+# What is Responsive Design?
+
+=> A responsive website **adjusts** its layout and content  
+   according to the screen size – mobile, tablet, desktop.
+
+ Goal: "Look good on all devices."
+
+----------------------------------------------------
+
+ Techniques for Responsive CSS:
+
+1️.Use % instead of px  
+   Example: width: 50%;  
+   It adjusts based on screen size.
+
+2️.Use `max-width` instead of `width`  
+    Example: max-width: 100%;  
+    Prevents content from overflowing screen.
+
+3️.Use `viewport` in HTML  
+    Add this in `<head>`:
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+----------------------------------------------------
+
+ What are Media Queries?
+
+ Media Queries are used to apply CSS only on specific screen sizes.
+
+ Basic Syntax:
+
+@media screen and (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+
+ When screen is **600px or less**, background becomes light blue.
+
+----------------------------------------------------
+
+ Full Example:
+
+<style>
+  body {
+    background-color: white;
+    font-size: 20px;
+  }
+
+  @media screen and (max-width: 768px) {
+    body {
+      background-color: lavender;
+      font-size: 16px;
+    }
+  }
+
+  @media screen and (max-width: 480px) {
+    body {
+      background-color: lightpink;
+      font-size: 14px;
+    }
+  }
+</style>
+
+=> Result:
+- Big screen – white background, large text  
+- Tablet – lavender background, medium text  
+- Mobile – pink background, small text
+
+----------------------------------------------------
+
+=>Common Breakpoints:
+
+480px – Mobile  
+768px – Tablet  
+1024px – Laptop  
+1200px+ – Desktop
+
+----------------------------------------------------
+
+=> Tip:
+ Always test your website on different devices or use "Inspect" → "Toggle Device Toolbar" in browser.
+
+----------------------------------------------------
+
+Next Topic:  
+ Bootstrap Introduction (Page 8)
+
+----------------------------------------------------

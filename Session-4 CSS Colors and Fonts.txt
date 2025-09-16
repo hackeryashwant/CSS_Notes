@@ -1,0 +1,96 @@
+
+----------------------------------------------------
+              CSS Colors and Fonts (Page 4)
+----------------------------------------------------
+
+=> Colors in CSS:
+You can use colors to style text and backgrounds.
+
+ Ways to Write Colors:
+1) Name – red, blue, green  
+2) HEX Code – #ff0000 (red)  
+3) RGB – rgb(255, 0, 0)  
+4) RGBA – rgb with transparency (alpha)  
+5) HSL – hsl(0, 100%, 50%)
+
+ Example:
+
+<style>
+  h1 {
+    color: blue;
+    background-color: lightgray;
+  }
+
+  p {
+    color: #008000; /* green */
+  }
+
+  div {
+    background-color: rgba(255, 0, 0, 0.5); /* red with transparency */
+  }
+</style>
+
+----------------------------------------------------
+
+=> Fonts in CSS:
+
+Used to style the text's appearance.
+
+ Common Properties:
+
+ `font-family` – sets the font style  
+ `font-size` – sets size of text  
+ `font-weight` – boldness (normal, bold)  
+ `font-style` – style of font (normal, italic)  
+ `text-align` – left, right, center  
+ `text-decoration` – underline, none, overline
+
+----------------------------------------------------
+
+ Example:
+
+<style>
+  h2 {
+    font-family: Arial;
+    font-size: 24px;
+    font-weight: bold;
+    color: darkblue;
+  }
+
+  p {
+    font-family: "Times New Roman";
+    font-size: 18px;
+    font-style: italic;
+    text-align: justify;
+    text-decoration: underline;
+  }
+</style>
+
+----------------------------------------------------
+
+ Google Fonts:
+
+You can use free fonts from [https://fonts.google.com](https://fonts.google.com)
+
+- Steps to Use:
+1. Visit site and choose a font (e.g., Roboto)
+2. Copy link into HTML `<head>`
+   Example:
+   <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+3. Use in CSS:
+   body {
+     font-family: 'Roboto', sans-serif;
+   }
+
+----------------------------------------------------
+
+=> Tips:
+- Always use a backup font (e.g., Arial, sans-serif)
+- Use readable fonts and proper size (16px or above)
+
+----------------------------------------------------
+
+Next Topic:
+ CSS Lists, Tables & Hover Effects (Page 5)
+
+----------------------------------------------------

@@ -1,0 +1,86 @@
+----------------------------------------------------
+      Bootstrap Responsive Utilities & Icons (Page 10)
+----------------------------------------------------
+
+ 1. What are Responsive Utilities?
+
+ These are Bootstrap classes that help show/hide content  
+   or adjust layout on different screen sizes.
+
+- Common Screen Sizes:
+- `sm` – Small (≥576px)  
+- `md` – Medium (≥768px)  
+- `lg` – Large (≥992px)  
+- `xl` – Extra Large (≥1200px)
+
+----------------------------------------------------
+
+=> 2. Display Classes
+
+- `d-none` – hide the element  
+- `d-block` – show the element as a block  
+- `d-sm-none` – hide on small screen  
+- `d-md-block` – show on medium screen
+
+=> Example:
+
+<p class="d-none d-md-block">
+  This text only shows on medium or large screens.
+</p>
+
+<p class="d-block d-md-none">
+  This text only shows on mobile screens.
+</p>
+
+----------------------------------------------------
+
+=> 3.Text Alignment (Responsive)
+
+- `text-start` – left  
+- `text-center` – center  
+- `text-end` – right
+
+- `text-sm-center` – center on small screen  
+- `text-md-end` – right on medium screen
+
+----------------------------------------------------
+
+=> 4. Spacing Utilities
+
+- `m` = margin, `p` = padding  
+- Numbers go from `0` to `5`  
+- Sides: `t` = top, `b` = bottom, `l` = left, `r` = right, `x` = left & right, `y` = top & bottom
+
+ Example:
+
+ `mt-3` – margin top 3  
+ `px-2` – padding left & right 2  
+ `mb-4` – margin bottom 4
+
+----------------------------------------------------
+
+=> 5. Bootstrap Icons
+
+- Add via CDN (copy and paste in head):
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+- Use inside HTML:
+
+<i class="bi bi-alarm"></i> Alarm Icon  
+<i class="bi bi-house"></i> Home Icon  
+<i class="bi bi-facebook"></i> Facebook Icon
+
+- You can make them bigger using:
+
+<i class="bi bi-star-fill" style="font-size: 2rem;"></i>
+
+----------------------------------------------------
+
+=> Tips:
+- Use responsive classes to build mobile-friendly sites  
+- Icons improve visual design without images  
+- Bootstrap is very powerful with just class names
+
+----------------------------------------------------
+  

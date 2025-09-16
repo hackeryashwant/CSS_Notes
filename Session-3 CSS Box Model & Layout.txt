@@ -1,0 +1,105 @@
+
+----------------------------------------------------
+            CSS Box Model & Layout (Page 3)
+----------------------------------------------------
+
+=> What is the Box Model?
+In CSS, every element is like a **box**.
+
+Box has 4 parts:
+1) Content – text or image inside the box  
+2) Padding – space around content (inside the border)  
+3) Border – line around padding  
+4) Margin – space outside the border
+
+----------------------------------------------------
+
+# Visual Structure:
+
+        ┌──────────────────────────────┐
+        │          Margin              │
+        │  ┌────────────────────────┐  │
+        │  │       Border           │  │
+        │  │  ┌──────────────────┐  │  │
+        │  │  │    Padding       │  │  │
+        │  │  │  ┌────────────┐  │  │  │
+        │  │  │  │  Content   │  │  │  │
+        │  │  │  └────────────┘  │  │  │
+        │  │  └──────────────────┘  │  │
+        │  └────────────────────────┘  │
+        └──────────────────────────────┘
+
+----------------------------------------------------
+
+- Example:
+
+<html>
+  <head>
+    <style>
+      .box {
+        width: 200px;
+        padding: 10px;
+        border: 2px solid black;
+        margin: 20px;
+        background-color: lightyellow;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">This is a Box Model</div>
+  </body>
+</html>
+
+ Explanation:
+- Width: size of the box  
+- Padding: space around text inside box  
+- Border: black border of 2px  
+- Margin: space outside the box  
+- Background-color: yellow color
+
+----------------------------------------------------
+
+-> Layout: How Elements are Arranged on Page
+
+=> display property:
+- `block` (default for div, p, h1...)  
+- `inline` (default for span, a...)  
+- `inline-block` (behaves like inline + block)
+
+ position property:
+- `static` (default)  
+- `relative` (moves from normal position)  
+- `absolute` (placed anywhere inside parent)  
+- `fixed` (sticks to screen even when scrolling)
+
+- Example:
+
+<style>
+  .sample {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    position: relative;
+    top: 20px;
+    left: 30px;
+  }
+</style>
+
+<div class="sample">Box</div>
+
+=> Box moves 20px down and 30px right.
+
+----------------------------------------------------
+
+=> Spacing Properties Recap:
+- margin: outer space  
+- padding: inner space  
+- border: line  
+- width / height: box size
+
+----------------------------------------------------
+
+Next Topic:
+ CSS Colors and Fonts (Page 4)
+
+----------------------------------------------------

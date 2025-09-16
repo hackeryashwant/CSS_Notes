@@ -1,0 +1,89 @@
+
+----------------------------------------------------
+          CSS Transitions & Animations (Page 6)
+----------------------------------------------------
+
+# What is a Transition?
+
+=> A transition is used to make CSS changes smooth over time  
+ Example: color changing slowly instead of instantly
+
+ Example:
+
+<style>
+  .box {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: background-color 2s;
+  }
+
+  .box:hover {
+    background-color: red;
+  }
+</style>
+
+<div class="box"></div>
+
+ When you move the mouse over the box, it slowly changes to red in 2 seconds.
+
+----------------------------------------------------
+
+ Transition Syntax:
+
+property | duration | timing-function | delay
+
+ Example:
+transition: width 2s ease-in 1s;
+
+----------------------------------------------------
+
+=> What is an Animation?
+
+=>Animation allows movement or style change using keyframes  
+ You control the steps of change
+
+ Example:
+
+<style>
+  .circle {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    animation: move 3s infinite;
+  }
+
+  @keyframes move {
+    0%   { transform: translateX(0px); }
+    50%  { transform: translateX(100px); }
+    100% { transform: translateX(0px); }
+  }
+</style>
+
+<div class="circle"></div>
+
+ The circle moves left to right and comes back in 3 seconds, repeating.
+
+----------------------------------------------------
+
+=> Animation Properties:
+
+`animation-name` – name of the keyframe  
+`animation-duration` – how long  
+`animation-timing-function` – speed curve  
+`animation-iteration-count` – how many times (e.g. infinite)  
+`animation-delay` – wait time before starting
+
+----------------------------------------------------
+
+ Tips:
+- Use transitions for hover effects  
+- Use animations for moving objects
+
+----------------------------------------------------
+
+Next Topic:  
+ Responsive CSS & Media Queries (Page 7)
+
+----------------------------------------------------

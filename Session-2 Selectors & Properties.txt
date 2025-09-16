@@ -1,0 +1,111 @@
+----------------------------------------------------
+          CSS Selectors & Properties (Page 2)
+----------------------------------------------------
+
+- What is a Selector?
+A **selector** is used to **select** which HTML element to style.
+
+-What is a Property?
+A **property** is the style you want to apply (like color, size).
+
+-What is a Value?
+A **value** is the setting of the property (like red, 20px).
+
+- Syntax:
+selector {
+  property: value;
+}
+
+----------------------------------------------------
+
+=> Common CSS Selectors:
+
+1️.Element Selector  
+   👉 It selects all elements of that type.
+
+   Example:
+   p {
+     color: blue;
+   }
+    All `<p>` tags will be blue.
+
+----------------------------------------------------
+
+2️.Class Selector (uses a dot `.`)  
+   👉 Used for specific styling. Multiple elements can use same class.
+
+   Example:
+   .note {
+     background-color: yellow;
+   }
+
+   In HTML:
+   <p class="note">This is important.</p>
+
+----------------------------------------------------
+
+3️. ID Selector (uses a hash `#`)  
+   👉 Used for unique element. Only one element should have that ID.
+
+   Example:
+   #mainheading {
+     color: red;
+   }
+
+   In HTML:
+   <h1 id="mainheading">Welcome</h1>
+
+----------------------------------------------------
+
+ Practice:
+
+<html>
+  <head>
+    <style>
+      p {
+        color: green;
+      }
+      .highlight {
+        background-color: lightblue;
+      }
+      #big {
+        font-size: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <p>This is normal paragraph.</p>
+    <p class="highlight">This is highlighted.</p>
+    <p id="big">This is big text.</p>
+  </body>
+</html>
+
+----------------------------------------------------
+
+=> Common CSS Properties:
+
+- color            👉 text color  
+- background-color 👉 background color  
+- font-size        👉 size of the text  
+- font-family      👉 style of the text  
+- text-align       👉 alignment (left, right, center)  
+- border           👉 border around element  
+- padding          👉 space inside border  
+- margin           👉 space outside border  
+
+----------------------------------------------------
+
+ Tip: Use `;` after every property.
+
+EExample:
+h1 {
+  color: purple;
+  font-size: 25px;
+}
+
+----------------------------------------------------
+
+Next Topic:
+ Box Model and Layout (Page 3)
+
+----------------------------------------------------

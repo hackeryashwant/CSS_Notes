@@ -1,0 +1,88 @@
+----------------------------------------------------
+          Bootstrap Introduction (Page 8)
+----------------------------------------------------
+
+# What is Bootstrap?
+
+- Bootstrap is a **free CSS framework**  
+
+- Made by Twitter team  
+
+- Purpose: To design websites **quickly** and easily   
+
+- Uses ready-made classes for layout, buttons, forms, etc.
+
+----------------------------------------------------
+
+# Why use Bootstrap?
+
+- Saves time – no need to write long CSS  
+- Mobile-friendly (responsive by default)  
+- Clean and modern design  
+- Easy to learn
+
+----------------------------------------------------
+
+- How to Add Bootstrap in Your HTML File?
+
+ Step 1: Add Bootstrap link in `<head>`
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ Step 2: Use Bootstrap classes in HTML tags
+
+----------------------------------------------------
+
+- Example 1: Bootstrap Button
+
+<html>
+  <head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <button class="btn btn-primary">Click Me</button>
+  </body>
+</html>
+
+- `btn` is base class, `btn-primary` gives blue color
+
+----------------------------------------------------
+
+- Example 2: Bootstrap Grid System
+
+<div class="container">
+  <div class="row">
+    <div class="col">Box 1</div>
+    <div class="col">Box 2</div>
+    <div class="col">Box 3</div>
+  </div>
+</div>
+
+- `container` = main wrapper  
+- `row` = row  
+- `col` = auto-sized columns
+
+----------------------------------------------------
+
+ Useful Bootstrap Classes:
+
+- `text-center` – center text  
+- `bg-warning` – yellow background  
+- `text-white` – white text  
+- `p-3` – padding  
+- `m-2` – margin  
+- `d-flex` – flex layout  
+- `btn-success` – green button  
+- `table` – table formatting  
+- `form-control` – input box style
+
+----------------------------------------------------
+
+- Tip:
+You only need to **add the class** in your HTML.  
+No need to write custom CSS for common things.
+
+----------------------------------------------------
+
+Next Topic:  
+ Bootstrap Layout and Components (Page 9)

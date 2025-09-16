@@ -1,0 +1,110 @@
+
+----------------------------------------------------
+        CSS Lists, Tables & Hover Effects (Page 5)
+----------------------------------------------------
+
+ 1. CSS for Lists
+
+=>Types of Lists:
+ Ordered List → <ol> (1, 2, 3)  
+ Unordered List → <ul> (•, ○, □)  
+ List Item → <li>
+
+ Example:
+
+<ul class="mylist">
+  <li>Apple</li>
+  <li>Banana</li>
+  <li>Mango</li>
+</ul>
+
+<style>
+  .mylist {
+    list-style-type: square;
+    color: green;
+    font-size: 18px;
+  }
+</style>
+
+ "list-style-type" can be: disc, circle, square, none
+
+----------------------------------------------------
+
+ 2. CSS for Tables
+
+=> Basic Tags:
+ <table> → table  
+ <tr> → row  
+ <th> → heading  
+ <td> → data cell
+
+ Example:
+
+<table class="mytable">
+  <tr>
+    <th>Name</th>
+    <th>City</th>
+  </tr>
+  <tr>
+    <td>Ravi</td>
+    <td>Pune</td>
+  </tr>
+</table>
+
+<style>
+  .mytable {
+    width: 50%;
+    border-collapse: collapse;
+  }
+  .mytable th, .mytable td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+  }
+  .mytable th {
+    background-color: lightblue;
+  }
+</style>
+
+ "border-collapse: collapse" removes double lines.
+
+----------------------------------------------------
+
+ 3. Hover Effects
+
+ Used when mouse is moved over an element.
+
+ Example:
+
+<style>
+  button {
+    background-color: lightgreen;
+    padding: 10px;
+    border: none;
+  }
+
+  button:hover {
+    background-color: darkgreen;
+    color: white;
+    cursor: pointer;
+  }
+</style>
+
+<button>Click Me</button>
+
+`:hover` adds style when mouse is on the element.
+
+----------------------------------------------------
+
+=> Bonus:
+You can also use hover on:
+ links (`a:hover`)  
+ images (`img:hover`)  
+ list items (`li:hover`)  
+
+----------------------------------------------------
+
+Next Topic:  
+ CSS Transitions and Animations (Page 6)
+
+----------------------------------------------------

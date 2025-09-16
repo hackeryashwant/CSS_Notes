@@ -1,0 +1,93 @@
+
+----------------------------------------------------
+      Bootstrap Layout & Components (Page 9)
+----------------------------------------------------
+
+# 1. Bootstrap Layout System
+
+=> Uses a 12-column **Grid System**  
+ Helps arrange content in rows and columns
+
+ Example: Three equal columns
+
+<div class="container">
+  <div class="row">
+    <div class="col">Column 1</div>
+    <div class="col">Column 2</div>
+    <div class="col">Column 3</div>
+  </div>
+</div>
+
+ You can also control width:
+
+<div class="col-6">Half Width</div>  
+<div class="col-4">One Third</div>
+
+ Columns always go inside a `.row`  
+`.container` centers and adds spacing
+
+----------------------------------------------------
+
+=> 2. Buttons
+
+=> Ready-made colored buttons:
+
+<button class="btn btn-primary">Primary</button>  
+<button class="btn btn-success">Success</button>  
+<button class="btn btn-danger">Danger</button>  
+<button class="btn btn-outline-dark">Outline</button>
+
+----------------------------------------------------
+
+ 3. Alerts
+
+=> Show warning or message box
+
+<div class="alert alert-warning">
+  This is a warning alert!
+</div>
+
+<div class="alert alert-success">
+  Success! Your action was completed.
+</div>
+
+----------------------------------------------------
+
+=> 4. Cards (Info Boxes)
+
+- Used to show content in a box format
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Card Title</h5>
+    <p class="card-text">This is a card with text.</p>
+    <a href="#" class="btn btn-primary">Read More</a>
+  </div>
+</div>
+
+----------------------------------------------------
+
+=> 5. Forms
+
+- Simple Bootstrap form styling:
+
+<input type="text" class="form-control" placeholder="Enter your name">  
+<textarea class="form-control" rows="3"></textarea>  
+<button class="btn btn-info mt-2">Submit</button>
+
+ `form-control` gives neat input boxes  
+ `mt-2` adds top margin
+
+----------------------------------------------------
+
+=> Tip:
+- Use Bootstrap to **save time**  
+- Just apply the **right class** to your HTML tags  
+- No need to write your own CSS for common design
+
+----------------------------------------------------
+
+Next Topic:  
+ Bootstrap Responsive Utilities & Icons (Page 10)
+
+----------------------------------------------------
